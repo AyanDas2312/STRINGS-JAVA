@@ -1,0 +1,17 @@
+class Solution {
+    public int reverse(int x) {
+        long t=0;
+        
+        
+        while(x != 0){
+            int d= x % 10;
+            t=t*10+d;
+            x/=10;
+        }
+        if(t> Integer.MAX_VALUE || t< Integer.MIN_VALUE){
+            return 0;
+        }
+        return (int) t;
+        
+    }
+}
